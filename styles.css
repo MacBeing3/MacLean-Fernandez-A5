@@ -1,0 +1,282 @@
+:root{
+    --brand-color:#555B2E;
+
+
+    --primary: #C79B3B;
+    --primary-focus: #725008;
+
+    --secondary:#1F3B4D;
+
+    --section-background:#725008;
+
+
+
+
+}
+
+/* classes to add font if not explicitly declared in class */
+.cinzel{
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: bold;
+}
+
+.ysbeau{
+    
+    font-family: "Ysabeau Office", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 50;
+    font-style: normal;
+
+}
+
+body{
+    background-color:var(--secondary);
+    color:white;
+
+    margin:0px;
+
+}
+
+a{
+    text-decoration:none;
+
+}
+
+/* 50px */
+h1{
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: bold;
+    text-transform: uppercase;
+
+    font-size:50px;
+}
+/* 40px */
+h2{
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: bold;
+    text-transform: uppercase;
+
+    font-size:40px;
+}
+h3{
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: bold;
+    text-transform: uppercase;
+
+    font-size:28px;
+}
+h4{
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 25;
+    font-style: normal;
+    text-transform: uppercase;
+
+    font-size:20px;
+}
+
+p{
+    font-family: "Ysabeau Office", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+
+    font-size:16px;
+}
+
+
+nav{
+    position:sticky;
+    top:0;
+    width:100%;
+    height:200px;
+    margin:0px;
+    margin-bottom:100px;
+    display:flex;
+    flex-direction:column;
+
+
+}
+
+.logo{
+    background-color:var(--brand-color);
+    
+    
+    font-size:100pt;
+    font-weight:700;
+    font-style:bold;
+    
+    margin:0px;
+    text-align:center;
+
+    padding:  0px;
+    
+    /* scroll animation found on Google */
+    animation: shrink-header linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0px 150px;
+
+}
+
+
+nav a{
+    color:white;
+}
+
+.navbar{
+    background-color:var(--primary);
+
+    margin:0px;
+    padding:5px 0px 5px 0px;
+
+    width:75%;
+    align-self:center;
+
+    list-style:none;
+    color:white;
+    font-size:18pt;
+    border-radius: 0 0 12px 12px;
+
+    display:flex;
+
+    flex-direction:row;
+    justify-content:space-around;
+}
+
+.navbar a{
+    padding:10px 15px;
+
+}
+
+
+.hero{
+    display:flex;
+    flex-direction:column;
+
+    padding:0px;
+}
+
+.hero h1{
+    padding:0px;
+    margin:0px 10px;
+}
+.hero h1.right{
+    text-align:right;
+    
+}
+
+/* services section */
+.services h2{
+    text-align:center;
+}
+
+.cosmetic h3{
+    margin-top:5px;
+}
+
+.cosmetic{
+    background:var(--section-background);
+    border-radius:25px;
+
+    margin:30px;
+    padding:20px;
+}
+
+.cosmetic li{
+    color:white;
+    
+
+}
+/* ::marker pseudo class was found on Google */
+.cosmetic ul li::marker{
+    content:"☆ ";
+    color:var(--primary);
+    font-size:1.8rem;
+}
+
+.cosmetic .item{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    align-items: center;
+
+    gap:15px;
+
+    margin:0px;
+}
+
+.cosmetic .item .rhs{
+    justify-self:flex-end;
+
+}
+
+.cosmetic .money{
+    font-size:55px;
+}
+
+
+/* book apointment section */
+.booking{
+    margin:30px;
+    border-radius:25px;
+
+    background:var(--section-background)
+
+}
+
+.booking h2{
+    text-align:center;
+}
+
+
+/* footer */
+footer .logo{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:0px;
+}
+.logo .social-link span{
+    font-size:16px;
+}
+
+footer .social-link{
+
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    justify-content:center;
+
+    gap:0px;
+    margin:0px;
+    padding:0px;
+
+}
+
+
+footer .social span{
+    text-align:left;
+    font-weight:50;
+}
+
+footer .social span.cinzel{
+    text-align:left;
+    font-weight:750;
+
+}
+
+
+
+@keyframes shrink-header {
+    to {
+        font-size: 5.0em;
+    }
+}
