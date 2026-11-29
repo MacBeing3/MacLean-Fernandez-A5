@@ -22,19 +22,19 @@
         </div>
 
         <ul class="navbar ysbeau">
-            <a href="#">
+            <a href="#" class="left">
                 <li>
                     About
                 </li>
             </a>
 
-            <a href="#">
+            <a href="/#services" class="middle">
                 <li>
                     Services
                 </li>
             </a>
             
-            <a href="#">
+            <a href="/#booking" class="right">
                 <li>
                     Book
                 </li>
@@ -51,7 +51,9 @@
         <img   
             src="https://cdnb.artstation.com/p/assets/images/images/056/373/693/4k/kudos-productions-zaun-diva.jpg?1669100595" 
             alt="Zaun Diva sporting various cosmetics provided by Zuan Beauty"
+            id="services"
         >
+        <!--     ^^^ hacky way to have navbar not block start of services-->
     </section>
 
     <section class="services">
@@ -60,13 +62,13 @@
         <div class="cosmetic bubblefield">
             <h3>Cosmetic</h3>
             <ul>
-                <a href="#">
+                <a href="./services/piercing.html">
                     <li>
                         <div class="item">
 
                             <div class="lhs">
                                 <h4>piercings</h4>
-                                <p>super descriptive text asdfasdf asdf asdf asdf asdf asdf</p>
+                                <p>Intimidate your foes with a hardcore piercing. BOGO 25%</p>
                             </div>
 
                             <div class="rhs">
@@ -77,13 +79,14 @@
                     </li>
                 </a>
 
-                <a href="#">
+                <a href="./services/prosthetic.html">
                     <li>
                         <div class="item">
 
                             <div class="lhs">
-                                <h4>piercings</h4>
-                                <p>super descriptive text asdfasdf asdf asdf asdf asdf asdf</p>
+                                <h4>Prosthetics</h4>
+                                <p>Need a replacement for your missing parts? 
+                                    This service covers assembly + installation of any prosthetic.</p>
                             </div>
 
                             <div class="rhs">
@@ -94,13 +97,13 @@
                 </a>
 
 
-                <a href="#">
+                <a href="./services/organ-replace.html">
                     <li>
                         <div class="item">
 
                             <div class="lhs">
-                                <h4>piercings</h4>
-                                <p>super descriptive text asdfasdf asdf asdf asdf asdf asdf</p>
+                                <h4>organ replacement</h4>
+                                <p>Lost a kidney? We might have a spare.</p>
                             </div>
 
                             <div class="rhs">
@@ -110,13 +113,13 @@
                     </li>
                 </a>
 
-                <a href="#">
+                <a href="./services/chemtech-conduit.html">
                     <li>
                         <div class="item">
 
                             <div class="lhs">
-                                <h4>piercings</h4>
-                                <p>super descriptive text asdfasdf asdf asdf asdf asdf asdf</p>
+                                <h4>chemtech conduit</h4>
+                                <p>conduitify yourself with chemtech</p>
                             </div>
 
                             <div class="rhs">
@@ -126,28 +129,13 @@
                     </li>
                 </a>
 
-                <a href="#">
-                    <li>
-                        <div class="item">
-
-                            <div class="lhs">
-                                <h4>piercings</h4>
-                                <p>super descriptive text asdfasdf asdf asdf asdf asdf asdf</p>
-                            </div>
-
-                            <div class="rhs">
-                                <span class="money">$</span>
-                            </div>
-                        </div>
-                    </li>
-                </a>
             </ul>
 
         </div>
 
     </section>
 
-    <section class="booking">
+    <section id="booking">
         <h2>book an appointment</h2>
 
         <form method="POST" action="/" class = "bubblefield">
@@ -178,7 +166,7 @@
     </section>
 
     <div id="booknow">
-        <a>
+        <a href="/#booking">
             <p>Book</p>
             <p>Now</p>
         </a>
