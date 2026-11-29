@@ -243,6 +243,7 @@ nav a{
 /* services section */
 .services h2{
     text-align:center;
+    margin-top:65px;
 }
 
 .cosmetic h3{
@@ -250,6 +251,15 @@ nav a{
 }
 
 
+.cosmetic ul{
+    display:grid;
+    grid-template-columns:1fr;
+    /* 
+        no need to change doc flow on mobile, but want to change for larger screens.
+        I think it is probably better practice not to be changing the display unless
+        necessary 
+    */
+}
 
 .cosmetic li{
     color:white;
@@ -259,7 +269,7 @@ nav a{
 
 }
 /* ::marker pseudo class was found on Google */
-.cosmetic ul li::marker{
+.cosmetic li::marker{
     content:"☆ ";
     color:var(--primary);
     font-size:1.8rem;
@@ -301,11 +311,13 @@ nav a{
 
 #booking h2{
     text-align:center;
+    margin-top:65px;
+
 }
 
 form{
-    display:flex;
-    flex-direction:column;
+    display:grid;
+    grid-template-columns:1fr;
     justify-content:center;
     align-items:flex-start;
 
@@ -324,7 +336,10 @@ form input{
     width:100%;
     height:50px;
 
-    padding:0px;
+
+    Box-sizing: border-box; 
+    /* getting alignment right with submit button is a pain without this */
+    padding:10px;
     margin:0px;
 
 
@@ -383,6 +398,10 @@ form button:hover h3,form button:focus h3{
     transform: translate(0px,-1px) scale(1.03)
 }
 
+p#form-status{
+    text-align:center;
+}
+
 /* book now sticky button */
 #booknow{
     position:fixed;
@@ -419,7 +438,18 @@ form button:hover h3,form button:focus h3{
     height:75px;
 
     padding:5px;
+
+    transition: background-color .2s,
+                transform .2s;
+                /* text decoration cant transition */
 }
+
+#booknow a:hover,#booknow a:focus{
+    background-color:var(--primary-focus);
+    text-decoration:underline;
+    transform: translate(-5px,-5px) scale(1.05);
+}
+
 
 #booknow p{
     margin:0px;
@@ -431,6 +461,8 @@ footer .logo{
     justify-content:center;
     align-items:center;
     gap:0px;
+
+    flex-wrap:wrap;
 }
 .logo .social-link span{
     font-size:16px;
@@ -475,4 +507,53 @@ footer .social span.cinzel{
     to {
         opacity:0%;
     }
+}
+
+@media(width>=1024px){
+
+    .cosmetic ul{
+
+        grid-template-columns:1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+
+    }
+
+    .item .rhs{
+        margin-right:50px;
+    }
+
+    form{
+        grid-template-columns:1fr 2fr
+    }
+
+    form input{
+       margin-bottom:10px; 
+       height:75px;
+
+       font-size:1.5em;
+
+    }
+
+    form h3{
+        text-align:center;
+    }
+
+    form button{
+        grid-column: span 2;
+    }
+    
+    p#form-status{
+        font-size:1.5em;
+        grid-column: span 2;
+    }
+
+
+}
+
+/* to accomodate very small screens, 
+logo stacks and divider is removed */
+@media(width<=328px){
+   #logobar{
+    color:var(--brand-color);
+   } 
 }

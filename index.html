@@ -138,28 +138,30 @@
     <section id="booking">
         <h2>book an appointment</h2>
 
-        <form method="POST" action="/" class = "bubblefield">
+        <form method="POST" action="#" class = "bubblefield" id="booking-form">
 
             <label for="username">
                 <h3>Name</h3>
             </label>
-            <input type = "text" name = "username">
+            <input type = "text" name = "username" required>
 
 
             <label for= "phonenum">
                 <h3>Phone</h3>
             </label>
-            <input type = "text" name = "phonenum">
-
+            <input type = "number" name = "phonenum" required>
+            <!-- although there is type "tel / phone" it doesnt do anything, 
+                so wanted to show we could restrict -->
 
             <label for="appntdate">
                 <h3>Appointment</h3>
             </label>
-            <input type = "text" name = "appntdate">
+            <input type = "date" name = "appntdate" required>
 
             <button type="submit">
                 <h3>Submit</h3>
             </button>
+            <p id="form-status"></p> 
 
         </form>
 
@@ -176,7 +178,7 @@
     <footer>
         <div class="logo">
             <span class="cinzel">
-                ZB |
+                ZB <span id="logobar">|</span>
             </span>
 
             <span class="social-link">
@@ -193,6 +195,6 @@
 
 
     </footer>
-    
+    <script src="./js/form.js"></script>
 </body>
 </html>
