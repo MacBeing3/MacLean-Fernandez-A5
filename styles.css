@@ -516,10 +516,11 @@ footer .social span.cinzel{
         grid-template-columns:1fr 1fr;
         grid-template-rows: 1fr 1fr;
 
+
     }
 
     .item .rhs{
-        margin-right:50px;
+        margin-right:100px;
     }
 
     form{
