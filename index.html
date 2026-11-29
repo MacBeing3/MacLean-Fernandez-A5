@@ -57,7 +57,7 @@
     <section class="services">
         <h2>Services</h2>
 
-        <div class="cosmetic">
+        <div class="cosmetic bubblefield">
             <h3>Cosmetic</h3>
             <ul>
                 <a href="#">
@@ -150,28 +150,40 @@
     <section class="booking">
         <h2>book an appointment</h2>
 
-        <form method="POST" action="/">
+        <form method="POST" action="/" class = "bubblefield">
 
-        <label>
-			Name
+            <label for="username">
+                <h3>Name</h3>
+            </label>
             <input type = "text" name = "username">
-		</label>
 
-        <label>
-			phone
+
+            <label for= "phonenum">
+                <h3>Phone</h3>
+            </label>
             <input type = "text" name = "phonenum">
-		</label>
 
-        <label>
-			Name
+
+            <label for="appntdate">
+                <h3>Appointment</h3>
+            </label>
             <input type = "text" name = "appntdate">
-		</label>
 
-        <button type="submit">Submit</button>
+            <button type="submit">
+                <h3>Submit</h3>
+            </button>
 
         </form>
 
     </section>
+
+    <div id="booknow">
+        <a>
+            <p>Book</p>
+            <p>Now</p>
+        </a>
+    </div>
+
 
     <footer>
         <div class="logo">
