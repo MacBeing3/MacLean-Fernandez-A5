@@ -318,7 +318,7 @@ nav a{
 form{
     display:grid;
     grid-template-columns:1fr;
-    justify-content:center;
+    justify-content:flex-start;
     align-items:flex-start;
 
     margin:20px;
@@ -329,6 +329,7 @@ form{
 label h3{
     margin-top:5px;
     margin-bottom:0px;
+    justify-self:left;
 }
 
 form input{
@@ -553,7 +554,46 @@ footer .social span.cinzel{
     margin:0px 30vw;
     }
 
+
+
+
+
+    /* #logobar{
+        color:var(--brand-color);
+    } */
+    
+    footer .logo span{
+        font-size:.75em;
+    }
+
+    #logobar{
+        font-size:1em;
+    }
+
+    footer .logo{
+        gap: 50px;
+    }
+
+    footer .social-link{
+        flex-direction:row;
+        gap:50px;
+    }
 }
+
+
+
+footer .social span{
+    text-align:left;
+    font-weight:50;
+}
+
+footer .social span.cinzel{
+    text-align:left;
+    font-weight:750;
+
+}
+
+
 
 /* to accomodate very small screens, 
 logo stacks and divider is removed */
