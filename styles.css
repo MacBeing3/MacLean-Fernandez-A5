@@ -233,7 +233,7 @@ nav a{
 
 .hero h1{
     padding:0px;
-    margin:0px 30px;
+    margin:0px 10vw;
 }
 .hero h1.right{
     text-align:right;
@@ -527,10 +527,10 @@ footer .social span.cinzel{
     }
 
     form input{
-       margin-bottom:10px; 
-       height:75px;
+        margin-bottom:10px; 
+        height:75px;
 
-       font-size:1.5em;
+        font-size:1.5em;
 
     }
 
@@ -547,13 +547,17 @@ footer .social span.cinzel{
         grid-column: span 2;
     }
 
+    .hero h1{
+    padding:0px;
+    margin:0px 30vw;
+    }
 
 }
 
 /* to accomodate very small screens, 
 logo stacks and divider is removed */
 @media(width<=328px){
-   #logobar{
+    #logobar{
     color:var(--brand-color);
-   } 
+    } 
 }
