@@ -205,7 +205,7 @@ nav a{
 
 .navbar a:hover,.navbar a:focus{
 
-    background-color:var(--primary-focus);
+    /* background-color:var(--primary-focus); */
     text-decoration:underline;
 
 }
@@ -343,7 +343,7 @@ form input{
     margin:0px;
 
 
-    /* doesnt actually add border, just removes auto one for some reason */
+    /* doesnt actually add border, just removes auto b/c no solid */
     border:black 10px;
     /* outline:none; */
 }
@@ -357,7 +357,7 @@ form button{
     display:block;
 
 
-    background-color:var(--primary);
+    background-color:var(--secondary);
 
     border-radius:25px;
 
@@ -367,7 +367,7 @@ form button{
     padding: 1px 2px;
     margin:20px 0px;
 
-    border:white 0px;
+    border:var(--primary) 3px solid;
     
     transition: background-color .2s,  
                 text-decoration .2s;
@@ -376,8 +376,8 @@ form button{
 
 form button h3{
     margin:0px;
-    color:var(--light-background-txt);
-    font-weight:600;
+    color:var(--primary);
+    font-weight:300;
 
     transition: color .2s,
                 transform .2s;
@@ -390,7 +390,7 @@ form button:hover,form button:focus{
 
     background-color:var(--secondary);
     text-decoration:underline;
-
+    border:white 3px solid;
 }
 
 form button:hover h3,form button:focus h3{
